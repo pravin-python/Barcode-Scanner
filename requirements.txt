@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+ultralytics
+requests
+opencv-python-headless
+zxing-cpp
+pyzbar
+numpy
+onnxruntime
+coloredlogs
+huggingface_hub
+python-multipart
+# Rust-based ZXing wrapper
+rxing
+# Optional for advanced morphology/metrics if opencv isn't enough,
+# but usually opencv is sufficient. Keeping it minimal for now.
+# scikit-image
+
+# Optional system libs:
+# sudo apt-get install libzbar0
